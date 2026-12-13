@@ -1,0 +1,29 @@
+{
+  "name": "@a11ygenius/cli",
+  "version": "0.1.0",
+  "description": "Check accessibility in source files, local builds and public websites.",
+  "type": "module",
+  "bin": {
+    "a11ygenius": "audit.mjs"
+  },
+  "files": [
+    "audit.mjs",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "repository": "github:a11ygenius/cli",
+  "homepage": "https://a11ygenius.com",
+  "license": "MIT",
+  "dependencies": {
+    "@a11ygenius/mcp": "0.3.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
